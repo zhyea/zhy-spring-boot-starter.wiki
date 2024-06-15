@@ -36,8 +36,8 @@ ResponseWrapper的使用方法如下：
 
 ```yml
 rw:
-	successCode: 0  #成功的code默认是0
-	failCode: 10000 #失败的code默认是10000
+  successCode: 0  #成功的code默认是0
+  failCode: 10000 #失败的code默认是10000
 ```
 
 如果要调整接口返回值的code，可以在配置文件 application.yaml 中添加如上配置并做调整。
@@ -85,7 +85,7 @@ rw:
 
 ```yml
 rw:
-	wrap-except: false
+  wrap-except: false
 ```
 
 目前就只需要做这些配置就够了。
